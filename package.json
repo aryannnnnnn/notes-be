@@ -1,0 +1,21 @@
+{
+  "name": "notes-backend",
+  "version": "1.0.0",
+  "description": "Tiny notes API — backend half of the Ansible practice project",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
